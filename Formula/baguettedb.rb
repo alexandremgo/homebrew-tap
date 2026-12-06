@@ -5,23 +5,23 @@ class Baguettedb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/alexandremgo/baguettedb/releases/download/v0.4.0/bdb_v0.4.0_darwin_arm64.tar.gz"
-      sha256 "f852acbe87c0081cffb52f8ef32851d3c300871e47aaed394740913744b4afbc"
+      url "https://github.com/alexandremgo/baguettedb/releases/download/v0.5.0/bdb_v0.5.0_darwin_arm64.tar.gz"
+      sha256 "c835f7b125d0a346884c8e231094ec568b9dabd320711df0c62f1f9b7512ee05"
     end
     on_intel do
-      url "https://github.com/alexandremgo/baguettedb/releases/download/v0.4.0/bdb_v0.4.0_darwin_amd64.tar.gz"
-      sha256 "23cb9ed267dbc763449f40fecff9383772f6f6c7160b634a2d2927878232f670"
+      url "https://github.com/alexandremgo/baguettedb/releases/download/v0.5.0/bdb_v0.5.0_darwin_amd64.tar.gz"
+      sha256 "1c9c5a02cc5a3431940407462e98c644d3040adc57cbc854ac87525084826034"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alexandremgo/baguettedb/releases/download/v0.4.0/bdb_v0.4.0_linux_arm64.tar.gz"
-      sha256 "4ad310ddfe8af0930124c5f89fb69092c39c07e3f53839b9340f042d6f445bb7"
+      url "https://github.com/alexandremgo/baguettedb/releases/download/v0.5.0/bdb_v0.5.0_linux_arm64.tar.gz"
+      sha256 "2f85fe58e8215767bf8a72ab7ae28241b9078648b0d32ad11f30f835b33556aa"
     end
     on_intel do
-      url "https://github.com/alexandremgo/baguettedb/releases/download/v0.4.0/bdb_v0.4.0_linux_amd64.tar.gz"
-      sha256 "80ee5b53ed70b4b01c00c2b928cc2545528036b29a00e21f21654f5934c99294"
+      url "https://github.com/alexandremgo/baguettedb/releases/download/v0.5.0/bdb_v0.5.0_linux_amd64.tar.gz"
+      sha256 "6386fe72ca00363138a6159967dbbe4e2477e9debef57ef66d37c072087becb6"
     end
   end
 
